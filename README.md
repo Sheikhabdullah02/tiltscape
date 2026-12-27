@@ -1,4 +1,4 @@
-# Tiltscape
+# Tiltscape: does data augmentation help a small CNN?
 
 Does flipping and tilting training photos help a small neural network recognise outdoor scenes? Two identical networks start from the same weights, and only one sees altered photos.
 
